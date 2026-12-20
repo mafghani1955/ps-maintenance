@@ -41,7 +41,7 @@
     max-width: 44rem;
     margin-left: clamp(1.25rem, 8vw, 7rem);
     margin-right: 1.25rem;
-    padding-top: clamp(1.75rem, 8vh, 5rem);
+    padding-top: clamp(1.5rem, 5vh, 3.5rem);
     padding-bottom: 42vh;
     text-shadow: 0 1px 12px rgba(6, 6, 7, .9);
   }
@@ -49,13 +49,13 @@
     display: flex;
     align-items: center;
     gap: .75rem;
-    margin: 0 0 clamp(1.5rem, 5vh, 3rem);
+    margin: 0 0 clamp(1.25rem, 3.5vh, 2.25rem);
     font-family: var(--slab);
     font-weight: 500;
     font-size: 1.125rem;
     color: var(--gold);
   }
-  .school img { height: 2.75rem; width: auto; }
+  .school img { height: clamp(8.5rem, 23vh, 12.5rem); width: auto; }
   h1 {
     margin: 0;
     font-family: var(--slab);
@@ -120,11 +120,10 @@
 
 <main>
   <p class="school">
-    <!-- To show the school logo, upload it as logo.png next to this file
-         and remove the comment marks around the next line:
-    <img src="logo.png" alt="">
-    -->
-    American Community School Amman
+    <!-- School logo: upload the file as logo.png in the same repository -->
+    <img src="logo.png" alt="American Community School, Amman, Jordan"
+         onload="this.nextElementSibling.remove()" onerror="this.remove()">
+    <span>American Community School Amman</span>
   </p>
 
   <h1>PowerSchool will be unavailable</h1>
